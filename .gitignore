@@ -1,0 +1,103 @@
+# Build directories
+build/
+build-*/
+debug/
+release/
+Debug/
+Release/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Qt generated files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+.qmake.cache
+.qmake.stash
+*.pro
+
+# Compiled executables
+*.exe
+*.app
+*.dSYM/
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+
+# Temporary files
+*~
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.ncb
+*.aps
+*.plg
+*.opt
+*.ilk
+*.pdb
+*.idb
+*.pch
+*.exp
+*.tlb
+*.tli
+*.tlh
+*.manifest
+*.res
+*.rc
+
+# Package files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.7z
+*.rar
+*.deb
+*.rpm
+*.msi
+*.dmg
+
+# Logs
+*.log
+
+# Test executables
+test_core_logic
+test_core_logic.exe
+
+# Generated documentation
+html/
+latex/
+doc/
